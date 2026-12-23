@@ -2,6 +2,9 @@
 
 ## Session protocol (mandatory)
 
+`PROGRESS.md` is a private working log. It is git-ignored: never commit it, link to it, or copy from it into
+anything public.
+
 1. **Start of every session:** read `PROGRESS.md` top entry first. That is the source of truth for
    where the work stands. Do not reconstruct state from git alone when the log exists.
 2. **End of every session, or after any commit:** run `npm run progress` to stamp today's entry

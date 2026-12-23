@@ -20,8 +20,7 @@ database and are exposed through one REST API.
 [The AI Site Auditor](https://akc031185.github.io/ai-site-auditor/) ·
 [The SDET Roadmap](https://akc031185.github.io/sdet-roadmap/) — all generated from this repo, details
 [below](#field-guides-one-site-per-agent-one-source). The thesis behind plate 44 is
-[docs/forward-deployed-tester-thesis.md](docs/forward-deployed-tester-thesis.md); the working log is
-[PROGRESS.md](PROGRESS.md).
+[docs/forward-deployed-tester-thesis.md](docs/forward-deployed-tester-thesis.md).
 
 ## Quick start
 
